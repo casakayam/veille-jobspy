@@ -1,8 +1,8 @@
 {
- "mis_a_jour": "2026-11-30T21:24:08+00:00",
+ "mis_a_jour": "2026-12-02T05:47:39+00:00",
  "ecartees": {
-  "titre exclu": 25,
-  "pas un poste en couple": 24
+  "titre exclu": 30,
+  "pas un poste en couple": 28
  },
  "requetes": [
   {
@@ -11,7 +11,7 @@
    ],
    "pays": "france",
    "requete": "couple gardiens",
-   "resultats": 10,
+   "resultats": 8,
    "retenues": 0
   },
   {
@@ -20,8 +20,8 @@
    ],
    "pays": "france",
    "requete": "couple gérants",
-   "resultats": 0,
-   "retenues": 0
+   "resultats": 1,
+   "retenues": 1
   },
   {
    "sites": [
@@ -56,8 +56,8 @@
    ],
    "pays": "france",
    "requete": "couple camping",
-   "resultats": 9,
-   "retenues": 0
+   "resultats": 15,
+   "retenues": 1
   },
   {
    "sites": [
@@ -74,7 +74,7 @@
    ],
    "pays": "france",
    "requete": "couple hôtel logé",
-   "resultats": 0,
+   "resultats": 2,
    "retenues": 0
   },
   {
@@ -83,8 +83,8 @@
    ],
    "pays": "france",
    "requete": "poste en couple",
-   "resultats": 24,
-   "retenues": 0
+   "resultats": 29,
+   "retenues": 1
   },
   {
    "sites": [
@@ -119,8 +119,8 @@
    ],
    "pays": "",
    "requete": "couple camping",
-   "resultats": 0,
-   "retenues": 0
+   "resultats": 1,
+   "retenues": 1
   },
   {
    "sites": [
@@ -155,8 +155,8 @@
    ],
    "pays": "spain",
    "requete": "pareja caseros",
-   "resultats": 0,
-   "retenues": 0
+   "resultats": 1,
+   "retenues": 1
   },
   {
    "sites": [
@@ -173,7 +173,7 @@
    ],
    "pays": "spain",
    "requete": "matrimonio interno",
-   "resultats": 0,
+   "resultats": 1,
    "retenues": 0
   },
   {
@@ -182,7 +182,7 @@
    ],
    "pays": "spain",
    "requete": "se busca pareja",
-   "resultats": 0,
+   "resultats": 1,
    "retenues": 0
   },
   {
@@ -227,7 +227,7 @@
    ],
    "pays": "ireland",
    "requete": "couple managers",
-   "resultats": 0,
+   "resultats": 1,
    "retenues": 0
   },
   {
@@ -325,54 +325,63 @@
   }
  ],
  "exemples_ecartes": [
+  "titre exclu | indeed | Gardien immeuble H/F | Amboise, CVL, France",
+  "pas un poste en couple | indeed | Gardien des salles communales H/F | Argonay, ARA, France",
   "titre exclu | indeed | Gardien d'immeuble H/F | Caen, N, France",
   "titre exclu | indeed | CDD - Gardien d'immeuble - H/F Bagneux - Vanves | Bagneux, A8, France",
   "titre exclu | indeed | Gardien d'immeuble H/F | Antony, A8, France",
-  "titre exclu | indeed | Gardien d'immeuble H/F | Givors, ARA, France",
   "pas un poste en couple | indeed | Gardien de Déchetterie/Chef d'Equipe (H/F) | Verdun, GE, France",
+  "titre exclu | indeed | Gardien d'immeuble H/F | Givors, ARA, France",
   "titre exclu | indeed | GARDIENNE / GARDIEN D'IMMEUBLES | Sartrouville, A8, France",
-  "titre exclu | indeed | Gardien(ne) d'Immeubles | Creil, HDF, France",
-  "pas un poste en couple | indeed | Gardien d équipement sportif F/H - EC21692 | Lyon, ARA, France",
-  "pas un poste en couple | indeed | Gardien hautement qualifié H/F | Le Vésinet, A8, France",
-  "pas un poste en couple | indeed | Gardien d équipement sportif spécialisé F/H - EC21692 | Lyon, ARA, France",
+  "pas un poste en couple | indeed | Employé polyvalent de camping | Le Mazeau, B5, France",
+  "titre exclu | indeed | Technicien polyvalent camping (H/F) | Biscarrosse, NA, France",
+  "pas un poste en couple | indeed | Agent de maintenance camping H/F | Saint-Jean-de-Monts, B5, France",
+  "titre exclu | indeed | Technicien(ne) Régional Itinérant Camping | Angles, B5, France",
+  "pas un poste en couple | indeed | Équipier Référent (H/F) Camping La Montagne de Reims | Val-de-Vesle, GE, France",
+  "titre exclu | indeed | Assistant de direction camping F/H- Stage | La Flotte, NA, France",
   "pas un poste en couple | indeed | Animateur polyvalent camping H/F – Poste logé | Argelès-sur-Mer, O, France",
   "pas un poste en couple | indeed | Agent de technique et espace vert logé en Camping (H/F) – Saison 2027 | Le Bourget-du-Lac, ARA, France",
   "pas un poste en couple | indeed | Responsable Animation camping H/f-poste logé | Argelès-sur-Mer, O, France",
   "pas un poste en couple | indeed | Réceptionniste camping H/F | Varreddes, A8, France",
   "pas un poste en couple | indeed | Directeur adjoint / Directrice adjointe de camping F/H | Talmont-Saint-Hilaire, B5, France",
   "pas un poste en couple | indeed | Gérant(e) de restaurant – Saison 2027 – Camping 4 étoiles en Dordogne | Saint-André-d'Allas, NA, France",
-  "pas un poste en couple | indeed | Réceptionniste camping F/H- CDD Saisonnier | Rivedoux-Plage, NA, France",
   "pas un poste en couple | indeed | Cuisinier / Cuisinière – Restaurant de camping (Saison 2027) | Roquebrune-sur-Argens, B8, France",
-  "pas un poste en couple | indeed | Spa praticien - réceptionniste en camping H/F | La Chapelle-Hermier, B5, France",
   "titre exclu | indeed | Ingénieur biologie computationnelle H/F analyse de données omiques | Valbonne, B8, France",
+  "pas un poste en couple | indeed | Gouvernant(e) d'hôtel H/F | Fontaines-en-Sologne, CVL, France",
+  "pas un poste en couple | indeed | 1er de réception H/F | Fontaines-en-Sologne, CVL, France",
+  "pas un poste en couple | indeed | 1er de réception H/F | Fontaines-en-Sologne, CVL, France",
+  "pas un poste en couple | indeed | Gouvernant(e) d'hôtel H/F | Fontaines-en-Sologne, CVL, France",
+  "titre exclu | indeed | Travailleur social H/F | Lille, HDF, France",
+  "pas un poste en couple | indeed | Assistant(e) Responsable Hébergement – Sales & Groups | Paris, A8, France",
+  "titre exclu | indeed | Comptable H/F | Paris, A8, France",
+  "titre exclu | indeed | Agent / Agente de soins - EHPAD Air du Temps H/F | Sautron, B5, France",
+  "titre exclu | indeed | Infirmier Maternité de jour et nuit - H/F - Vacations | Ermont, A8, France",
+  "titre exclu | indeed | Psychologue H/F : Maternité, Unité d'Accompagnement Personnalisé (UAP) et Cs PMA | Cergy-Pontoise, A8, France",
+  "titre exclu | indeed | Stage Assistant(e) Chef de projet de Marketing – Communication H/F | Limonest, ARA, France",
   "pas un poste en couple | indeed | CHARGÉ(E) DE LA GESTION LOCATIVE SOCIALE ET DE L'ANIMATION COLLECTIVE | Brétigny-sur-Orge, A8, France",
-  "pas un poste en couple | indeed | Chargé de Gestion Spécialisée F/H | Nice, B8, France",
   "pas un poste en couple | indeed | Directeur Logistique (H/F) | Le Havre, N, France",
-  "titre exclu | indeed | Technicienne supérieure ou technicien supérieur de maintenance électrotechnique  | Paris 12e, A8, France",
   "titre exclu | indeed | Éducateur / Éducatrice de jeunes enfants (H/F) | Fontenay-aux-Roses, A8, France",
-  "pas un poste en couple | indeed | Gestionnaire RH F/H/X | Condé-sur-Vire, N, France",
-  "pas un poste en couple | indeed | Cadre Administratif De Pôle F/H 100% - Pôle des Spécialités Pédiatriques - Hôpit | Bron, ARA, France",
+  "titre exclu | indeed | Technicienne supérieure ou technicien supérieur de maintenance électrotechnique  | Paris 12e, A8, France",
   "pas un poste en couple | indeed | Technico-commercial(e) sédentaire F/H | Fain-lès-Montbard, BFC, France",
   "titre exclu | indeed | Infirmier vacataire H/F | La Courneuve, A8, France",
-  "titre exclu | indeed | Post-doc (H/F) – Fonctionnalisations et caractérisations de matériaux de type MX | Nantes, B5, France",
+  "pas un poste en couple | indeed | Chargé de Gestion Spécialisée F/H | Nice, B8, France",
+  "pas un poste en couple | indeed | Gestionnaire RH F/H/X | Condé-sur-Vire, N, France",
+  "pas un poste en couple | indeed | Cadre Administratif De Pôle F/H 100% - Pôle des Spécialités Pédiatriques - Hôpit | Bron, ARA, France",
+  "titre exclu | indeed | Responsable Comptable des opérations de restructurations & Fiscalité F/H | Mauguio, O, France",
+  "pas un poste en couple | indeed | Responsable Laboratoire R&D BIO3(H/F) | Carros, B8, France",
+  "pas un poste en couple | indeed | Technico-commercial(e) sédentaire F/H | Fain-lès-Montbard, BFC, France",
+  "pas un poste en couple | indeed | Chef du Laboratoire de Développement de Dispositifs Médicaux H/F | Grenoble, ARA, France",
   "titre exclu | indeed | Ingénieur de recherche en génie chimique (H/F) | Palaiseau, A8, France",
   "pas un poste en couple | indeed | Commercial H/F - EBRA MEDIAS | Mulhouse, GE, France",
-  "pas un poste en couple | indeed | Chef du Laboratoire de Développement de Dispositifs Médicaux H/F | Grenoble, ARA, France",
-  "titre exclu | indeed | Technicien chantier / atelier transformateurs HTA/HTB (H/F) | Mâcon, BFC, France",
   "titre exclu | indeed | Ingénieur biologie computationnelle H/F analyse de données omiques | Valbonne, B8, France",
+  "titre exclu | indeed | Technicien chantier / atelier transformateurs HTA/HTB (H/F) | Mâcon, BFC, France",
   "titre exclu | indeed | Ingénieur.e en mathématiques appliquées et modélisation pour des problèmes multi | Lyon, ARA, France",
-  "pas un poste en couple | indeed | Responsable Laboratoire R&D BIO3(H/F) | Carros, B8, France",
-  "titre exclu | indeed | Opérateur Montage Câblage HDR - F/H | Cholet, B5, France",
-  "pas un poste en couple | indeed | Cuisinier Dégustations mariage (H/F) | Tournan-en-Brie, A8, France",
-  "titre exclu | indeed | TECHNICIEN MÉCANIQUE DE PRODUCTION | Clamart, A8, France",
-  "titre exclu | indeed | TECHNICIEN MONTEUR-CÂBLEUR ÉLECTRONIQUE DE PRODUCTION | Clamart, A8, France",
-  "titre exclu | indeed | TECHNICIEN ASSEMBLAGE ET TESTS ÉLECTROMÉCANIQUES | Clamart, A8, France",
-  "titre exclu | indeed | Ingénieur Essais Mécaniques - Zwick - St-Ouen l'Aumône H/F | Saint-Ouen-l'Aumône, A8, France",
-  "titre exclu | indeed | Ingénieur Essais Mécaniques - Zwick - St-Ouen l'Aumône H/F | Saint-Ouen-l'Aumône, A8, France",
+  "titre exclu | hellowork | Opérateur de Production H/F | Houilles, 78, France",
+  "titre exclu | hellowork | Technicien de Maintenance Dominance Électrique H/F | Boos, 76, France",
+  "titre exclu | hellowork | Travailleur Social H/F | Lille, 59, France",
   "titre exclu | hellowork | Educateur Spécialisé H/F | Colombes, 92, France",
   "titre exclu | hellowork | CDI Médecin Généraliste en Service de Court Séjour Gériatrique - Occitanie H/F | Occitanie",
-  "titre exclu | hellowork | Médecin Généraliste H/F | Toulouse, 31, France",
-  "pas un poste en couple | hellowork | Vétérinaires Canin H/F | Ligueil, 37, France",
-  "titre exclu | hellowork | Opérateur de Production H/F | Carrières-sur-Seine, 78, France"
+  "pas un poste en couple | indeed | Auxiliar Administrativo/a | Málaga, AN, Spain",
+  "titre exclu | indeed | Part Time Care Support Worker Family Hub Closing Date 28.12.29 | Dublin, D, Ireland"
  ]
 }
