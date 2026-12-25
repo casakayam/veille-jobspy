@@ -1,8 +1,9 @@
 {
- "mis_a_jour": "2026-12-24T15:43:04+00:00",
+ "mis_a_jour": "2026-12-25T15:44:11+00:00",
  "ecartees": {
-  "pas un poste en couple": 49,
-  "titre exclu": 29
+  "titre exclu": 28,
+  "pas un poste en couple": 64,
+  "hors Europe": 1
  },
  "requetes": [
   {
@@ -11,7 +12,7 @@
    ],
    "pays": "france",
    "requete": "couple gardiens",
-   "resultats": 12,
+   "resultats": 10,
    "retenues": 0
   },
   {
@@ -20,7 +21,7 @@
    ],
    "pays": "france",
    "requete": "couple gérants",
-   "resultats": 2,
+   "resultats": 1,
    "retenues": 1
   },
   {
@@ -56,7 +57,7 @@
    ],
    "pays": "france",
    "requete": "couple camping",
-   "resultats": 22,
+   "resultats": 17,
    "retenues": 1
   },
   {
@@ -84,7 +85,7 @@
    "pays": "france",
    "requete": "poste en couple",
    "resultats": 30,
-   "retenues": 0
+   "retenues": 1
   },
   {
    "sites": [
@@ -92,7 +93,7 @@
    ],
    "pays": "france",
    "requete": "gardien refuge",
-   "resultats": 3,
+   "resultats": 1,
    "retenues": 0
   },
   {
@@ -170,7 +171,7 @@
    ],
    "pays": "spain",
    "requete": "pareja caseros",
-   "resultats": 3,
+   "resultats": 2,
    "retenues": 0
   },
   {
@@ -188,7 +189,7 @@
    ],
    "pays": "spain",
    "requete": "matrimonio interno",
-   "resultats": 4,
+   "resultats": 5,
    "retenues": 2
   },
   {
@@ -197,7 +198,7 @@
    ],
    "pays": "spain",
    "requete": "se busca pareja",
-   "resultats": 5,
+   "resultats": 6,
    "retenues": 0
   },
   {
@@ -224,7 +225,7 @@
    ],
    "pays": "ireland",
    "requete": "live-in couple",
-   "resultats": 3,
+   "resultats": 1,
    "retenues": 0
   },
   {
@@ -242,7 +243,7 @@
    ],
    "pays": "ireland",
    "requete": "couple managers",
-   "resultats": 4,
+   "resultats": 1,
    "retenues": 0
   },
   {
@@ -332,52 +333,47 @@
    ],
    "pays": "",
    "requete": "live-in couple",
-   "resultats": 0,
-   "erreurs": {
-    "linkedin": "response status code 429 (blocked: use a proxy)"
-   },
+   "resultats": 30,
    "retenues": 0
   }
  ],
  "exemples_ecartes": [
+  "titre exclu | indeed | Gardien/ne d'immeuble F/H | Saint-Denis, A8, France",
+  "pas un poste en couple | indeed | GARDIEN-JARDINIER H/F | Béziers, O, France",
   "pas un poste en couple | indeed | Gardien de gymnase (h/f) | Viroflay, A8, France",
-  "titre exclu | indeed | GARDIENNE / GARDIEN D'IMMEUBLES | Malzéville, GE, France",
-  "titre exclu | indeed | Gardien d'immeuble - Catégorie B F/H | Le Pouliguen, B5, France",
   "pas un poste en couple | indeed | Gardien de secteur H/F | Lyon, ARA, France",
+  "titre exclu | indeed | GARDIENNE / GARDIEN D'IMMEUBLES | Malzéville, GE, France",
+  "titre exclu | indeed | Gardien d'immeuble (H/F) | Villeurbanne, ARA, France",
+  "titre exclu | indeed | Gardien d'immeuble - Catégorie B F/H | Le Pouliguen, B5, France",
   "titre exclu | indeed | Gardien d'Immeubles Sarcelles H/F | Sarcelles, A8, France",
   "pas un poste en couple | indeed | Gardien logements saisonniers H/F | Courchevel, ARA, France",
-  "titre exclu | indeed | Gardien(ne) d’immeuble H/F | La Rochelle, NA, France",
   "titre exclu | indeed | Gardien d'immeuble non logé (H/F) | Toulouse, O, France",
-  "pas un poste en couple | indeed | GARDIEN DES EQUIPEMENTS SPORTIFS REMPLAÇANT (H/F) | Villefontaine, ARA, France",
-  "titre exclu | indeed | Gardien d'immeuble H/F - Beauvais (Antenne Argentine) (Non logé) | Beauvais, HDF, France",
-  "titre exclu | indeed | Gardien d'immeuble H/F - Beauvais (Antenne Saint Lucien) (Non logé) | Beauvais, HDF, France",
-  "titre exclu | indeed | Gardien d'immeubles - Temps partiel 50% H/F | La Ricamarie, ARA, France",
-  "pas un poste en couple | indeed | Chef Gérant H/F | Bourges, CVL, France",
+  "titre exclu | indeed | Deviens animateur polyvalent en camping (H/F) | Alternance | Fréjus, B8, France",
+  "titre exclu | indeed | Animateur polyvalent (H/F) en Camping en Alternance | La Baule-Escoublac, B5, France",
   "pas un poste en couple | indeed | Job Dating Biscarrosse 17/02 - Trouve ton job en camping ! | Biscarrosse, NA, France",
   "pas un poste en couple | indeed | Directeur/trice de camping | Vic-la-Gardiole, O, France",
   "pas un poste en couple | indeed | Homme/femme toutes mains en camping (Service technique) | Avrillé, B5, France",
   "titre exclu | indeed | Technicien(ne) camping | Plouhinec, A2, France",
-  "titre exclu | indeed | Agent d'entretien / Agent de ménage (H/F) - Camping *** | Magné, NA, France",
-  "pas un poste en couple | indeed | Réceptionniste polyvalent/e camping | Carnac, A2, France",
-  "pas un poste en couple | indeed | Réceptionniste polyvalent(e) - Accueil et communication (H/F) - Camping*** | Magné, NA, France",
-  "pas un poste en couple | indeed | Employé/e polyvalent de camping (H/F) – Maintenance et ménage | Carnac, A2, France",
   "pas un poste en couple | indeed | Gérance restaurant camping **** 129 emplacements | Saint-Trojan-les-Bains, NA, France",
-  "pas un poste en couple | indeed | Réceptionniste – Camping (H/F) | Signy-l'Abbaye, GE, France",
-  "pas un poste en couple | indeed | Chef(fe) d'équipe camping (H/F) | Fréjus, B8, France",
   "pas un poste en couple | indeed | Responsable de salle au sein d'un Camping H/F | Pornichet, B5, France",
-  "pas un poste en couple | indeed | Manager(euse) de site camping (H/F) | Dol-de-Bretagne, A2, France",
+  "pas un poste en couple | indeed | Chef(fe) d'équipe camping (H/F) | Fréjus, B8, France",
   "pas un poste en couple | indeed | Gérance restaurant camping **** 129 emplacements | Saint-Trojan-les-Bains, NA, France",
-  "titre exclu | indeed | Technicien(ne) maintenance camping F/H | Clairvaux-les-Lacs, BFC, France",
+  "pas un poste en couple | indeed | Manager(euse) de site camping (H/F) | Dol-de-Bretagne, A2, France",
   "titre exclu | indeed | Technicien(ne) maintenance camping F/H | Clairvaux-les-Lacs, BFC, France",
   "pas un poste en couple | indeed | Agent technique et entretien Camping F/H- CDD Saisonnier | Saumur, B5, France",
+  "titre exclu | indeed | Technicien(ne) maintenance camping F/H | Clairvaux-les-Lacs, BFC, France",
   "pas un poste en couple | indeed | Directrice / Directeur de camping / Annecy F/H | Lathuile, ARA, France",
   "pas un poste en couple | indeed | Agent technique et entretien Camping F/H- CDD Saisonnier | Saumur, B5, France",
-  "pas un poste en couple | indeed | Directrice / Directeur de camping / Annecy F/H | Lathuile, ARA, France",
-  "pas un poste en couple | indeed | AGENT TECHNIQUE CAMPING H/F- Saison d'été 2027 | Biarritz, NA, France",
+  "titre exclu | indeed | Infirmier responsable adjoint de centre de PMI-CSS F/H | Créteil, A8, France",
+  "pas un poste en couple | indeed | Chef de projets Équipements Industriels Pharmaceutiques X/F/H | Carros, B8, France",
+  "titre exclu | indeed | Auxiliaire socio-éducatif.ve de jour | Paris 19e, A8, France",
   "pas un poste en couple | indeed | Adjoint au chef du service modes d'accueil F/H | Créteil, A8, France",
   "pas un poste en couple | indeed | Agent de Service Hôtelier (ASH) H/F CDD | Romans, ARA, France",
+  "pas un poste en couple | indeed | Assistant de Vie F/H | Limoges, NA, France",
+  "pas un poste en couple | indeed | Assistant de Vie H/F | Limoges, NA, France",
   "titre exclu | indeed | Chercheur-e post-doctorant-e hématopoïèse clonale et vascularite - h/f | Paris, A8, France",
   "titre exclu | indeed | Psychomotricien F/H | Créteil, A8, France",
+  "titre exclu | indeed | Ingenieur responsable de la restauration - h/f | Échirolles, ARA, France",
   "titre exclu | indeed | AIDE SOIGNANTE DE NUIT EN CDI | Dijon, BFC, France",
   "pas un poste en couple | indeed | Responsable pdj (H/F) | Megève, ARA, France",
   "titre exclu | indeed | Postdoc (H/F): Compréhension des processus interfaciaux dans les batteries par é | Paris, A8, France",
@@ -386,37 +382,54 @@
   "titre exclu | indeed | Offre temporaire - 1 Sage-femme | Dumbéa, DTM, France",
   "pas un poste en couple | indeed | Responsable Qualité Projet (H/F) | Château-Renault, CVL, France",
   "pas un poste en couple | indeed | Métrologue H/F | Mulhouse, GE, France",
+  "titre exclu | indeed | Ingénieur Essais H/F | Saint-Priest, ARA, France",
+  "titre exclu | indeed | Infirmier diplômé d'état H/F Temps partiel (0,8 ETP) | Nantes, B5, France",
   "pas un poste en couple | indeed | Manager de restaurant H/F | Éragny, A8, France",
-  "pas un poste en couple | indeed | Secrétaire Médicale H/F | Villejuif, A8, France",
-  "pas un poste en couple | indeed | Médiateur/Médiatrice scolaire | Toulouse, O, France",
   "titre exclu | indeed | Auxiliaire de puériculture maternité - h/f | Saint-Julien-en-Genevois, ARA, France",
-  "pas un poste en couple | indeed | Intervenant(e) social(e) - service CSAPA HEBERGEMENT UMN - CDI temps plein | Amiens, HDF, France",
-  "pas un poste en couple | indeed | ASH VIE (H/F) | Auray, A2, France",
   "pas un poste en couple | indeed | Chef de cuisine H/F | Éragny, A8, France",
-  "pas un poste en couple | indeed | Monteur équipement H/F | Bourges, CVL, France",
-  "titre exclu | indeed | Opérateur FAL / piste drone (F/H) | Marseille, B8, France",
-  "titre exclu | indeed | 1 Sage-femme (poste susceptible d'être vacant) | Dumbéa, DTM, France",
-  "titre exclu | indeed | Infirmier/Technicien Préleveur H/F | Bobigny, A8, France",
+  "pas un poste en couple | indeed | ASH VIE (H/F) | Auray, A2, France",
   "titre exclu | indeed | Sage-femme F/H | Saint-Gaudens, O, France",
   "pas un poste en couple | indeed | Vétérinaire mixte – Gournay-en-Bray | Gournay-en-Bray, N, France",
-  "pas un poste en couple | indeed | Un magasinier en produit de santé arsenal - h/f | Grenoble, ARA, France",
-  "titre exclu | indeed | CH Briançon - Psychologue H/F Pôle Femmes Parents Enfants - 100% | Gap, B8, France",
-  "titre exclu | indeed | Technicien de laboratoire H/F - EC20653 | La Roche-sur-Yon, B5, France",
-  "titre exclu | indeed | Technicien qualité H/F | Vitry-sur-Seine, A8, France",
+  "titre exclu | indeed | Ergothérapeute h/f à 50% | Colmar, GE, France",
+  "pas un poste en couple | indeed | Responsable développement RH - CDI - LYON (H/F) | Lyon, ARA, France",
   "titre exclu | indeed | Conseiller sport éducatif (H/F) - Ref 65976 - EC20649 | Chambéry, ARA, France",
-  "titre exclu | indeed | Conseiller sport éducatif (H/F) - Ref 65976 | Chambéry, ARA, France",
-  "titre exclu | indeed | Conseiller sport éducatif (H/F) - Ref 65976 | Chambéry, ARA, France",
-  "pas un poste en couple | indeed | Niñera-empleada de hogar interna con inglés/francés en Brasschaat (Bélgica) | Madrid, MD, Spain",
+  "pas un poste en couple | indeed | Niñera interna con experiencia en bebés en Chamberí (Madrid) | Madrid, MD, Spain",
   "pas un poste en couple | indeed | Interna con experiencia en cuidado de matrimonio mayor | Getxo, PV, Spain",
+  "hors Europe | indeed | Fontanero/a calefactor/a | San Cibrao Das Viñas (Capital), GA, Spai",
   "pas un poste en couple | indeed | Cristalero/a en Ruta – Indefinido | Barcelona, CT, Spain",
   "pas un poste en couple | indeed | Interna con experiencia en villas, protocolo de servicio en Lugano (Suiza) | Madrid, MD, Spain",
   "titre exclu | indeed | Field Service Technician | CT, Spain",
   "pas un poste en couple | indeed | Case Management Worker - Own Door | Dublin, D, Ireland",
-  "pas un poste en couple | indeed | Senior Housing and Development Lead | Dublin, D, Ireland",
-  "pas un poste en couple | indeed | Night Deputy Manager - Rosa's Place | Dublin, D, Ireland",
   "pas un poste en couple | indeed | Case Management Worker - Own Door | Dublin, D, Ireland",
-  "pas un poste en couple | indeed | Wedding & Events Manager | MN, Ireland",
-  "pas un poste en couple | indeed | Senior Housing and Development Lead | Dublin, D, Ireland",
-  "pas un poste en couple | indeed | Night Deputy Manager - Rosa's Place | Dublin, D, Ireland"
+  "pas un poste en couple | linkedin | Greece Sentence Recording | Athens, Attiki, Greece",
+  "pas un poste en couple | linkedin | Content Manager | Paris, Île-de-France, France",
+  "pas un poste en couple | linkedin | Slovenian Language Transcription | Novo Mesto, Novo Mesto, Slovenia",
+  "pas un poste en couple | linkedin | Personalleitung (m/w/d) | Weeze, North Rhine-Westphalia, Germany",
+  "pas un poste en couple | linkedin | Partnerships & Community Coordinator (H/F) | Levallois-Perret, Île-de-France, France",
+  "pas un poste en couple | linkedin | Manager, People Analytics | Stockholm, Stockholm County, Sweden",
+  "pas un poste en couple | linkedin | Senior Product Designer - Post Booking Experience | Rotterdam, South Holland, Netherlands",
+  "pas un poste en couple | linkedin | Manager, People Analytics | Vilnius, Vilniaus, Lithuania",
+  "pas un poste en couple | linkedin | Auxiliar de geriatría | Boecillo, Castilla and Leon, Spain",
+  "pas un poste en couple | linkedin | Founder Assistant | Stockholm, Stockholm County, Sweden",
+  "pas un poste en couple | linkedin | Gouvernant(e) à domicile H/F | Paris, Île-de-France, France",
+  "pas un poste en couple | linkedin | Spanish Customer Service Advisor (for a very popular hotel booking platform) Hyb | Lisbon Metropolitan Area",
+  "pas un poste en couple | linkedin | Founding Sales and Key Account Lead | Malta",
+  "pas un poste en couple | linkedin | Customer Success Manager - CRM - H/F | Greater Paris Metropolitan Region",
+  "pas un poste en couple | linkedin | Groups & Events Manager | One&Only Aesthesis, Athens | Greece",
+  "titre exclu | linkedin | Healthcare Assistants Kilkenny | Kilkenny, County Kilkenny, Ireland",
+  "pas un poste en couple | linkedin | Kaufmännische:r Leiter:in / General Manager (m/w/d) Deutschland | Berlin, Berlin, Germany",
+  "pas un poste en couple | linkedin | Assistant(e) Maître(esse) d'hôtel ( continu du soir ) F/H | La Baule, Pays de la Loire, France",
+  "pas un poste en couple | linkedin | SENIOR LIVE EXPERIENCE DESIGNER (d/f/m) | Frankfurt am Main, Hesse, Germany",
+  "pas un poste en couple | linkedin | Owner Experience Manager (m/w/d) | Berlin, Berlin, Germany",
+  "pas un poste en couple | linkedin | Klantenservice medewerker Remote/Onsite Portugal | Lisbon, Lisbon, Portugal",
+  "pas un poste en couple | linkedin | Asistent/-ka v content ekipi | Ljubljana, Slovenia",
+  "pas un poste en couple | linkedin | Dir-Human Resources-B | Vienna, Vienna, Austria",
+  "pas un poste en couple | linkedin | Group Product Manager - Agentic Systems | European Union",
+  "pas un poste en couple | linkedin | Operations Assistant | Hungary",
+  "pas un poste en couple | linkedin | Enterprise Account Executive - Denmark | Copenhagen, Capital Region of Denmark, D",
+  "pas un poste en couple | linkedin | Head of Marketing (Client Growth) | Valletta, Valletta, Malta",
+  "pas un poste en couple | linkedin | Luxury Travel Planner | Touring & Custom Itineraries (Portugal Remote) | Portugal",
+  "pas un poste en couple | linkedin | Director of Human Resources - Hotel Bristol, a Luxury Collection Hotel, Vienna | Vienna, Vienna, Austria",
+  "titre exclu | linkedin | Health Care Assistant | Mallow, County Cork, Ireland"
  ]
 }
